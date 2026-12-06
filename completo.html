@@ -10,9 +10,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="assets/icone-192.png">
   <link rel="apple-touch-icon" href="assets/icone-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="fonts/fontes.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,5 +24,6 @@
   <noscript>Este app precisa do JavaScript ativado.</noscript>
   <script src="materiais.js"></script>
   <script src="app.js"></script>
+  <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>
