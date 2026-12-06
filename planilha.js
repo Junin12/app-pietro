@@ -335,7 +335,8 @@ function telaLogin() {
     <label>Usuário<input name="login" value="Pietro Fasano" autocomplete="username" required></label>
     <label>Senha<input name="senha" type="password" minlength="6" required autocomplete="current-password"></label>
     <button class="principal">ENTRAR</button>
-  </form>`;
+  </form>
+    <p class="mini" style="text-align:center;margin-top:14px"><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>`;
   estado();
 }
 

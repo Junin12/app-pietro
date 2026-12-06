@@ -1,0 +1,40 @@
+{
+  "packageId": "br.com.wiapps.pietro",
+  "host": "wiapps.com.br",
+  "name": "Pietro Resolve",
+  "launcherName": "Pietro Resolve",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#F5C518",
+  "themeColorDark": "#F5C518",
+  "navigationColor": "#FFFDF5",
+  "navigationColorDark": "#FFFDF5",
+  "navigationDividerColor": "#FFFDF5",
+  "navigationDividerColorDark": "#FFFDF5",
+  "backgroundColor": "#FFFDF5",
+  "enableNotifications": false,
+  "startUrl": "/pietro/",
+  "iconUrl": "https://wiapps.com.br/pietro/assets/icone-512.png",
+  "maskableIconUrl": "https://wiapps.com.br/pietro/assets/icone-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wiapps.com.br/pietro/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wiapps.com.br/pietro/",
+  "minSdkVersion": 21,
+  "orientationLock": false
+}

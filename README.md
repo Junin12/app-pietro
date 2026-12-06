@@ -22,3 +22,8 @@ PROMPT_APP.md                                   → escopo e prompt original
 - **Publicar:** GitHub Pages (push no main). A cópia do cPanel é manual: reenviar index.html, planilha.js, planilha.css, completo.html, app.js, style.css, manifest.json e materiais.js.
 - **Chaves e senhas:** Não usa chave de servidor: os dados ficam no aparelho. Nunca coloque o valor de uma chave neste arquivo.
 <!-- manutencao:fim -->
+
+## Play Store
+- Pacote TWA em [`play-store/`](play-store/). Recomendação: **teste fechado** só com o Pietro (ver `LOJA.md`, inclusive o usuário de teste que a Play pede).
+- `sw.js` novo guarda o app para abrir sem sinal. **Suba a `VERSAO` no `sw.js` a cada publicação.**
+- Na cópia do cPanel, envie também `sw.js`, `privacidade.html`, a pasta `fonts/` e `assets/icone-maskable-512.png`.

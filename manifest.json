@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "Pietro Resolve · Reparos a domicílio",
   "short_name": "Pietro Resolve",
   "description": "Clientes, orçamentos, execução com fotos, carteira e documentos.",
@@ -10,7 +11,27 @@
   "background_color": "#FFFDF5",
   "theme_color": "#F5C518",
   "icons": [
-    { "src": "assets/icone-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icone-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "assets/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "productivity"
   ]
 }

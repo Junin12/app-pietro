@@ -250,7 +250,7 @@ async function tLogin() {
       ${novo ? html`<label for="l-conf">Repita a senha</label>
         <input id="l-conf" type="password" name="confirma" minlength="6" maxlength="100" required autocomplete="new-password">` : ''}
       <button class="botao principal grande">${novo ? 'CRIAR SENHA E ENTRAR' : 'ENTRAR'}</button>
-    </form></section>`);
+    </form><p class="mini" style="text-align:center;margin-top:14px"><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p></section>`);
 }
 
 function sair() {
